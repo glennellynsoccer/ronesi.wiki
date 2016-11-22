@@ -21,19 +21,19 @@
 
 **Reports**
 
-* [[Game Schedule By Date Field Time|Report-Game-Schedule-By-Date-Field-Time]]
-* [[Game Schedule By Date Time Field|Report-Game-Schedule-By-Date-Time-Field]]
-* [[Referee Games|Report-Referee-Games]]
-* [[Compressed Referee Games|Report-Compressed-Referee-Games]]
-* [[Event Referee Game Summary|Report-Event-Referee-Game-Summary]]
-* [[Event Referee Game Details|Report-Event-Referee-Game-Details]]
-* [[Game Cards|Report-Game-Cards]]
-* [[Game Schedule By Club By Gender By Age Group|Report-Game-Schedule-By-Club-By-Gender-By-Age-Group]]
+* [[Game Schedule By Date Field Time|Report.Game-Schedule-By-Date-Field-Time]]
+* [[Game Schedule By Date Time Field|Report.Game-Schedule-By-Date-Time-Field]]
+* [[Referee Games|Report.Referee-Games]]
+* [[Compressed Referee Games|Report.Compressed-Referee-Games]]
+* [[Event Referee Game Summary|Report.Event-Referee-Game-Summary]]
+* [[Event Referee Game Details|Report.Event-Referee-Game-Details]]
+* [[Game Cards|Report.Game-Cards]]
+* [[Game Schedule By Club By Gender By Age Group|Report.Game-Schedule-By-Club-By-Gender-By-Age-Group]]
 
 **Available to Referees**
 
-* [[Referee Details Entry|Referee-Referee-Details-Entry]]
-* [[Referee Availability|Referee-Referee-Availability]]
-* [[Referee Games|Referee-Referee-Games]]
-* [[Events|Referee-Events]]
-* [[Available Games|Referee-Available-Games]]
+* [[Referee Details Entry|Referee.Referee-Details-Entry]]
+* [[Referee Availability|Referee.Referee-Availability]]
+* [[Referee Games|Referee.Referee-Games]]
+* [[Events|Referee.Events]]
+* [[Available Games|Referee.Available-Games]]
