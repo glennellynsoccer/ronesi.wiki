@@ -1,7 +1,7 @@
 
 # Table - Orgs
 
-| Table | Attribute | Label/Placeholder | Input Type | Data Type | Data Type (Oracle) | Nullable
+| Table | Column | Label/Placeholder | Input Type | Data Type | Data Type (Oracle) | Nullable
 |:--|:--|:--|:--|:--|:--|:--
 | orgs | id | Org ID | text | number | NUMBER(3,0) | No
 | orgs | org_name | Org Name | text | string | VARCHAR2(100) | No
