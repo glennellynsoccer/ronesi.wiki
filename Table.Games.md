@@ -3,3 +3,19 @@
 
 | Table | Attribute | Label/Placeholder | Input Type | Data Type | Data Type (Oracle) | Nullable
 |:--|:--|:--|:--|:--|:--|:--
+| games | game_id |  | text | string | VARCHAR2(8) | No
+| games | event_id |  | text | number | NUMBER(5,0) | No
+| games | game_date |  | text | date | DATE | No
+| games | game_time |  | text | string | VARCHAR2(8) | No
+| games | game_field |  | text | string | VARCHAR2(15) | No
+| games | game_bg |  | text | string | VARCHAR2(1) | Yes
+| games | game_group_name |  | text | string | VARCHAR2(15) | No
+| games | game_flight |  | text | string | VARCHAR2(12) | Yes
+| games | game_type |  | text | string | VARCHAR2(15) | Yes
+| games | game_home_team |  | text | string | VARCHAR2(25) | No
+| games | game_away_team |  | text | string | VARCHAR2(25) | No
+| games | game_ref_id |  | text | string | VARCHAR2(6) | Yes
+| games | game_ar1_id |  | text | string | VARCHAR2(6) | Yes
+| games | game_ar2_id |  | text | string | VARCHAR2(6) | Yes
+| games | park_id |  | text | number | NUMBER(6,0) | Yes
+| games | game_comments |  | text | string | VARCHAR2(30) | Yes
