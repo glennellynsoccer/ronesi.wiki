@@ -2,5 +2,6 @@
 # Validation (Reference)
 
 * required
-* is-date, is-email, ..
+* max-length(100)
+* is(date), is(email)
 * (more)
