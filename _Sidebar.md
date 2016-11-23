@@ -7,7 +7,7 @@
 * [[Contacts|Table.Contacts]] **(VERIFIED)**
 * [[Referees|Table.Referees]] **(UNVERIFIED)**
 * [[Games|Table.Games]] **(UNVERIFIED)**
-* [[Parks|Table.Parks]] **(UNVERIFIED)**
+* [[Parks|Table.Parks]] **(VERIFIED)**
 * [[Fields|Table.Fields]] **(UNVERIFIED)**
 * [[Rates|Table.Rates]] **(UNVERIFIED)**
 * [[Events|Table.Events]] **(UNVERIFIED)**
