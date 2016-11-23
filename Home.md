@@ -3,7 +3,7 @@
 
 ## TODO
 
-* VERIFY
+* VERIFY Tables
   * [Tables - Organizations](Table.Orgs)
   * [Tables - Contacts](Table.Contacts)
   * [Tables - Referees](Table.Referees)
@@ -12,4 +12,6 @@
   * [Tables - Fields](Table.Fields)
   * [Tables - Rates](Table.Rates)
   * [Tables - Events](Table.Events)
+  * (Comments)
+    * Changes here will make its way to the [app](https://glennellynsoccer.github.io/)
 
