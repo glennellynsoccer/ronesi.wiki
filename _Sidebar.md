@@ -6,7 +6,7 @@
 * [[Organizations|Table.Orgs]] **(VERIFIED)**
 * [[Contacts|Table.Contacts]] **(VERIFIED)**
 * [[Referees|Table.Referees]] **(UNVERIFIED)**
-* [[Referees|Table.Referee Availability]] **(UNVERIFIED)**
+* [[Referee Availability|Table.Referee Availability]] **(UNVERIFIED)**
 * [[Games|Table.Games]] **(UNVERIFIED)**
 * [[Parks|Table.Parks]] **(VERIFIED)**
 * [[Rates|Table.Rates]] **(UNVERIFIED)**
