@@ -20,4 +20,6 @@
 | events | event_mon | Monday | select | date | DATE | Yes | is(date) | for Type Tournament only
 | events | event_start_date | Start Date  | select | date | DATE | Yes | is(date) | for Type League only
 | events | event_end_date | End Date  | select | date | DATE | Yes | is(date) | for Type League only
-| events | comments | | | | | | | allow cloning from existing Events (only 1 row is cloned)
+
+# More
+* allow cloning from existing Events (only 1 row is cloned)
