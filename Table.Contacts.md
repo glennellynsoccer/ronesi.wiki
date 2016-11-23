@@ -1,8 +1,8 @@
 
 # Table - Contacts
 
-| Table | [Column](Ref.Column) | Label/Placeholder | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation)
-|:--|:--|:--|:--|:--|:--|:--|:--
+| Table | [Column](Ref.Column) | Label/Placeholder | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
+|:--|:--|:--|:--|:--|:--|:--|:--|:--
 | contacts | contact_id | ID | text | string | VARCHAR2(5) | No | 
 | contacts | contact_email | Email | text | string | VARCHAR2(50) | No | 
 | contacts | org_id | Org | text | number | NUMBER(3,0) | No | 
