@@ -9,7 +9,7 @@
 | games | game_time |  | text | string | VARCHAR2(8) | No
 | games | game_field |  | text | string | VARCHAR2(15) | No
 | games | game_bg |  | text | string | VARCHAR2(1) | Yes
-| games | game_group_name |  | text | string | VARCHAR2(15) | No
+| games | [rate_group_name](Table.Rates) |  | text | string | VARCHAR2(15) | No
 | games | game_flight |  | text | string | VARCHAR2(12) | Yes
 | games | game_type |  | text | string | VARCHAR2(15) | Yes
 | games | game_home_team |  | text | string | VARCHAR2(25) | No
