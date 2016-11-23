@@ -5,7 +5,7 @@
 |:--|:--|:--|:--|:--|:--|:--|:--|:--
 | contacts | [id](Ref.Primary Key) | ID | text | string | VARCHAR2(5) | No |  |  generated |
 | contacts | contact_email | Email | text | string | VARCHAR2(50) | No | is(email) |
-| contacts | org_id | Org | select | number | NUMBER(3,0) | No | | LOV from Organizations, show Org Name, save Org ID |
+| contacts | [org_id](Table.Orgs) | Org | select | number | NUMBER(3,0) | No | | LOV from Organizations, show Org Name, save Org ID |
 | contacts | contact_first_name | First Name | text | string | VARCHAR2(20) | No | 
 | contacts | contact_last_name | Last Name | text | string | VARCHAR2(20) | No | 
 | contacts | contact_title | Title | text | string | VARCHAR2(50) | Yes | 
