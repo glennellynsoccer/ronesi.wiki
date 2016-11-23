@@ -14,8 +14,8 @@
 | games | game_type |  | text | string | VARCHAR2(15) | Yes
 | games | game_home_team |  | text | string | VARCHAR2(25) | No
 | games | game_away_team |  | text | string | VARCHAR2(25) | No
-| games | game_ref_id |  | text | string | VARCHAR2(6) | Yes
-| games | game_ar1_id |  | text | string | VARCHAR2(6) | Yes
-| games | game_ar2_id |  | text | string | VARCHAR2(6) | Yes
+| games | [ref_center_id](Table.Referees) |  | text | string | VARCHAR2(6) | Yes
+| games | [ref_ar1_id](Table.Referees) |  | text | string | VARCHAR2(6) | Yes
+| games | [ref_ar2_id](Table.Referees) |  | text | string | VARCHAR2(6) | Yes
 | games | [park_id](Table.Parks) |  | text | number | NUMBER(6,0) | Yes
 | games | game_comments |  | text | string | VARCHAR2(30) | Yes
