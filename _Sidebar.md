@@ -11,7 +11,7 @@
 * [[Games|Table.Games]] **(UNVERIFIED)**
 * [[Parks|Table.Parks]] **(VERIFIED)**
 * [[Rates|Table.Rates]] **(UNVERIFIED)**
-* [[Events|Table.Events]] **(UNVERIFIED)**
+* [[Events|Table.Events]] **(VERIFIED)**
 
 **Process**
 
