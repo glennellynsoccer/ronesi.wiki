@@ -5,7 +5,7 @@
 |:--|:--|:--|:--|:--|:--|:--|:--|:--
 | contacts | contact_id | ID | text | string | VARCHAR2(5) | No |  |  generated |
 | contacts | contact_email | Email | text | string | VARCHAR2(50) | No | 
-| contacts | org_id | Org | text | number | NUMBER(3,0) | No | | from Organizations |
+| contacts | org_id | Org | text | number | NUMBER(3,0) | No | | LOV from Organizations, show Org Name, save Org ID |
 | contacts | contact_first_name | First Name | text | string | VARCHAR2(20) | No | 
 | contacts | contact_last_name | Last Name | text | string | VARCHAR2(20) | No | 
 | contacts | contact_title | Title | text | string | VARCHAR2(50) | Yes | 
