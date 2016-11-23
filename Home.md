@@ -7,6 +7,7 @@
   * [Tables - Organizations](Table.Orgs)
   * [Tables - Contacts](Table.Contacts)
   * [Tables - Referees](Table.Referees)
+  * [Tables - League Availability](Table.League Availability)
   * [Tables - Tournament Availability](Table.Tournament Availability)
   * [Tables - Games](Table.Games)
   * [Tables - Parks](Table.Parks)
