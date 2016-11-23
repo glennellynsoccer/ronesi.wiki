@@ -5,6 +5,7 @@
 * textarea
 * select
 * password
+* phone
 * (more)
 
 
