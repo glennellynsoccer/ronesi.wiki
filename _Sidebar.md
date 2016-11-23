@@ -3,7 +3,7 @@
 
 **Tables**
 
-* [[Organizations|Table.Orgs]] (UNVERIFIED)
+* [[Organizations|Table.Orgs]] (**UNVERIFIED**)
 * [[Contacts|Table.Contacts]] (UNVERIFIED)
 * [[Referees|Table.Referees]] (UNVERIFIED)
 * [[Games|Table.Games]] (UNVERIFIED)
