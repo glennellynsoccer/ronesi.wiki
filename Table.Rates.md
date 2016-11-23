@@ -2,7 +2,7 @@
 # Table - Rates
 
 | Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
-|:--|:--|:--|:--|:--|:--|:--|:--|:--
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
 | rates | [id](Ref.Primary Key) | ID |  | text | number | NUMBER(6,0) | No | | generated
 | rates | [event_id](Table.Events) | Event |  | select| number | NUMBER(5,0) | No | | LOV from Events, show Event Name, save Event ID
 | rates | rate_group_name | Group |  | text | string | VARCHAR2(30) | No
