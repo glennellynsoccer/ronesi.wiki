@@ -3,10 +3,10 @@
 
 | Table | [Column](Ref.Column) | Label/Placeholder | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--
-| rates | rate_id |  | text | number | NUMBER(6,0) | No
-| rates | event_id |  | text | number | NUMBER(5,0) | No
-| rates | rate_group_name |  | text | string | VARCHAR2(30) | Yes
-| rates | rate_ref |  | text | number | NUMBER(2,0) | Yes
-| rates | rate_ar |  | text | number | NUMBER(2,0) | Yes
-| rates | rate_duration |  | text | string | VARCHAR2(10) | Yes
-| rates | rate_number_ref |  | text | string | VARCHAR2(5) | Yes
+| rates | rate_id | ID | text | number | NUMBER(6,0) | No | | generated
+| rates | event_id | Event | select| number | NUMBER(5,0) | No | | LOV from Events, show Event Name, save Event ID
+| rates | rate_group_name | Group | text | string | VARCHAR2(30) | No
+| rates | rate_ref | Referee | text | number | NUMBER(2,0) | No
+| rates | rate_ar | AR | text | number | NUMBER(2,0) | No
+| rates | rate_duration | Duration | select | string | VARCHAR2(10) | No | | 2x10, 2x20, 2x25, 2x30, 2x35, 2x40, 2x45
+| rates | rate_number_ref | # of Refs | select| string | VARCHAR2(1) | No | | 1, 2 or 3
