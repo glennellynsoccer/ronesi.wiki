@@ -1,8 +1,8 @@
 
 # Table - Games
 
-| Table | [Column](Ref.Column) | Label/Placeholder | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation)
-|:--|:--|:--|:--|:--|:--|:--|:--
+| Table | [Column](Ref.Column) | Label/Placeholder | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
+|:--|:--|:--|:--|:--|:--|:--|:--|:--
 | games | game_id |  | text | string | VARCHAR2(8) | No
 | games | event_id |  | text | number | NUMBER(5,0) | No
 | games | game_date |  | text | date | DATE | No
