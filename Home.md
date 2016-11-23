@@ -3,7 +3,7 @@
 
 ## TODO
 
-* VERIFY Tables
+* **VERIFY Tables**
   * [Tables - Organizations](Table.Orgs)
   * [Tables - Contacts](Table.Contacts)
   * [Tables - Referees](Table.Referees)
