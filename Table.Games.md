@@ -4,7 +4,7 @@
 | Table | [Column](Ref.Column) | Label/Placeholder | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--
 | games | [id](Ref.Primary Key) |  | text | string | VARCHAR2(8) | No
-| games | event_id |  | text | number | NUMBER(5,0) | No
+| games | [event_id](Table.Events) |  | text | number | NUMBER(5,0) | No
 | games | game_date |  | text | date | DATE | No
 | games | game_time |  | text | string | VARCHAR2(8) | No
 | games | game_field |  | text | string | VARCHAR2(15) | No
