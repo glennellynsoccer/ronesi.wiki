@@ -15,8 +15,8 @@
 | events | event_independent_contractor | IC | text | string | VARCHAR2(1) | Yes | | IC pdf form if required
 | events | event_self_addressed_envelope | Envelope | boolean | string | VARCHAR2(1) | Yes
 | events | event_fri | Friday | text | date | DATE | Yes | | for Tournament only
-| events | event_sat | Saturday | text | date | DATE | Yes | for Tournament only
-| events | event_sun | Sunday  | text | date | DATE | Yes | for Tournament only
-| events | event_mon | Monday | text | date | DATE | Yes | for Tournament only
+| events | event_sat | Saturday | text | date | DATE | Yes | | for Tournament only
+| events | event_sun | Sunday  | text | date | DATE | Yes | | for Tournament only
+| events | event_mon | Monday | text | date | DATE | Yes | | for Tournament only
 | events | event_start_date | Start Date  | text | date | DATE | Yes | | for League only
 | events | event_end_date | End Date  | text | date | DATE | Yes | | for League only
