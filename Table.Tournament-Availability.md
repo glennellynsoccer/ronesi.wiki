@@ -2,14 +2,14 @@
 
 | Table | [Column](Ref.Column) | Label/Placeholder | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--
-| referees | id | Referee ID | text | string | VARCHAR2(6) | No | | from Referee
-| referees | ref_id | Referee ID | text | string | VARCHAR2(6) | No | | from Referee
-| referees | ref_email | Email | text | string | VARCHAR2(50) | Yes
-| referees | ref_first_name | First Name | text | string | VARCHAR2(20) | No
-| referees | ref_last_name | Last Name | text | string | VARCHAR2(20) | No
-| referees | ref_short_name | Short Name | text | string | VARCHAR2(8) | No
-| referees | ref_city | City | text | string | VARCHAR2(50) | Yes
-| referees | ref_state | State | text | string | VARCHAR2(10) | Yes
+| tournament availability | id | Tournament Availability ID | text | string | VARCHAR2(8) | No | | generated 
+| tournament availability | event_id | Event ID | select| string | VARCHAR2(6) | No | | from Referee
+| tournament availability | ref_email | Email | text | string | VARCHAR2(50) | Yes
+| tournament availability | ref_first_name | First Name | text | string | VARCHAR2(20) | No
+| tournament availability | ref_last_name | Last Name | text | string | VARCHAR2(20) | No
+| tournament availability | ref_short_name | Short Name | text | string | VARCHAR2(8) | No
+| tournament availability | ref_city | City | text | string | VARCHAR2(50) | Yes
+| tournament availability | ref_state | State | text | string | VARCHAR2(10) | Yes
 | referees | ref_zip | ZIP | text | string | VARCHAR2(10) | Yes
 | referees | ref_primary_phone | Primary Phone | text | string | VARCHAR2(25) | Yes
 | referees | ref_secondary_phone | Secondary Phone | text | string | VARCHAR2(25) | Yes
