@@ -1,8 +1,8 @@
 
 # Table - Events
 
-| Table | Attribute | Label/Placeholder | Input Type | Data Type | Data Type (Oracle) | Nullable
-|:--|:--|:--|:--|:--|:--|:--
+| Table | [Column](Ref.Column) | Label/Placeholder | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation)
+|:--|:--|:--|:--|:--|:--|:--|:--
 | events | event_id |  | text | number | NUMBER(5,0) | No
 | events | org_id |  | text | number | NUMBER(3,0) | No
 | events | event_name |  | text | string | VARCHAR2(100) | No
