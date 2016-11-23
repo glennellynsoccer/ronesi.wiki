@@ -5,15 +5,15 @@
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
 | events | [id](Ref.Primary Key) | ID |  | text | number | NUMBER(5,0) | No | | generated
 | events | [org_id](Table.Orgs) | Org |  | select | number | NUMBER(3,0) | No | | LOV from Organizations, show Org Name, save Org ID
-| events | event_name | Event |  | text | string | VARCHAR2(100) | No
-| events | event_year | Year |  | select | number | NUMBER(4,0) | No | | current year or next year
-| events | event_location | Location |  | text | string | VARCHAR2(100) | No
-| events | event_website | Website |  | text | string | VARCHAR2(150) | Yes | | URL of tournament general info
-| events | event_type | Type |  | select | string | VARCHAR2(20) | No | | Tournament or League
-| events | event_rules | Rules |  | text | string | VARCHAR2(150) | Yes | | URL of tournament rules
-| events | event_w9 | W9 |  | text | string | VARCHAR2(1) | Yes | | W9 pdf form if required
-| events | event_independent_contractor | IC |  | text | string | VARCHAR2(1) | Yes | | IC pdf form if required
-| events | event_self_addressed_envelope | Envelope |  | boolean | string | VARCHAR2(1) | Yes
+| events | event_name | Event | Hawks Cup | text | string | VARCHAR2(100) | No
+| events | event_year | Year | 2016 | select | number | NUMBER(4,0) | No | | current year or next year
+| events | event_location | Location | Oak Brook, IL | text | string | VARCHAR2(100) | No
+| events | event_website | Website | http://www.usaunitedsocceracademy.com/Hawks-Cup-Spring/ | text | string | VARCHAR2(150) | Yes | | URL of tournament general info
+| events | event_type | Type | Tournament | select | string | VARCHAR2(20) | No | | Tournament or League
+| events | event_rules | Rules | http://www.usaunitedsocceracademy.com/Hawks-Cup-Spring/general_rules.php | text | string | VARCHAR2(150) | Yes | | URL of tournament rules
+| events | event_w9 | W9 | .../W9.pdf | text | string | VARCHAR2(1) | Yes | | W9 pdf form if required
+| events | event_independent_contractor | IC | .../IC_Form.pdf | text | string | VARCHAR2(1) | Yes | | IC pdf form if required
+| events | event_self_addressed_envelope | Envelope | Y | boolean | string | VARCHAR2(1) | Yes
 | events | event_fri | Friday |  | select | date | DATE | Yes | is(date) | for Type Tournament only
 | events | event_sat | Saturday |  | select | date | DATE | Yes | is(date) | for Type Tournament only
 | events | event_sun | Sunday  |  | select | date | DATE | Yes | is(date) | for Type Tournament only
