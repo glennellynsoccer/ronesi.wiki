@@ -14,9 +14,9 @@
 | events | event_w9 | W9 | text | string | VARCHAR2(1) | Yes | | W9 pdf form if required
 | events | event_independent_contractor | IC | text | string | VARCHAR2(1) | Yes | | IC pdf form if required
 | events | event_self_addressed_envelope | Envelope | boolean | string | VARCHAR2(1) | Yes
-| events | event_fri | Friday | select | date | DATE | Yes | is(date) | for Tournament only
-| events | event_sat | Saturday | select | date | DATE | Yes | is(date) | for Tournament only
-| events | event_sun | Sunday  | select | date | DATE | Yes | is(date) | for Tournament only
-| events | event_mon | Monday | select | date | DATE | Yes | is(date) | for Tournament only
-| events | event_start_date | Start Date  | select | date | DATE | Yes | is(date) | for League only
-| events | event_end_date | End Date  | select | date | DATE | Yes | is(date) | for League only
+| events | event_fri | Friday | select | date | DATE | Yes | is(date) | for Type Tournament only
+| events | event_sat | Saturday | select | date | DATE | Yes | is(date) | for Type Tournament only
+| events | event_sun | Sunday  | select | date | DATE | Yes | is(date) | for Type Tournament only
+| events | event_mon | Monday | select | date | DATE | Yes | is(date) | for Type Tournament only
+| events | event_start_date | Start Date  | select | date | DATE | Yes | is(date) | for Type League only
+| events | event_end_date | End Date  | select | date | DATE | Yes | is(date) | for Type League only
