@@ -10,7 +10,7 @@
 * [[Tournament Availability|Table.Tournament-Availability]] **(UNVERIFIED)**
 * [[Games|Table.Games]] **(UNVERIFIED)**
 * [[Parks|Table.Parks]] **(VERIFIED)**
-* [[Rates|Table.Rates]] **(UNVERIFIED)**
+* [[Rates|Table.Rates]] **(VERIFIED)**
 * [[Events|Table.Events]] **(VERIFIED)**
 
 **Process**
