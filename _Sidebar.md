@@ -3,8 +3,8 @@
 
 **Tables**
 
-* [[Organizations|Table.Orgs]] **(UNVERIFIED)**
-* [[Contacts|Table.Contacts]] **(UNVERIFIED)**
+* [[Organizations|Table.Orgs]] **(VERIFIED)**
+* [[Contacts|Table.Contacts]] **(VERIFIED)**
 * [[Referees|Table.Referees]] **(UNVERIFIED)**
 * [[Games|Table.Games]] **(UNVERIFIED)**
 * [[Parks|Table.Parks]] **(UNVERIFIED)**
