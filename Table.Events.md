@@ -4,7 +4,7 @@
 | Table | [Column](Ref.Column) | Label/Placeholder | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--
 | events | [id](Ref.Primary Key) | ID | text | number | NUMBER(5,0) | No | | generated
-| events | org_id | Org | select | number | NUMBER(3,0) | No | | LOV from Organizations, show Org Name, save Org ID
+| events | [org_id](Table.Orgs) | Org | select | number | NUMBER(3,0) | No | | LOV from Organizations, show Org Name, save Org ID
 | events | event_name | Event | text | string | VARCHAR2(100) | No
 | events | event_year | Year | select | number | NUMBER(4,0) | No | | current year or next year
 | events | event_location | Location | text | string | VARCHAR2(100) | No
