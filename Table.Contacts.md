@@ -9,5 +9,5 @@
 | contacts | contact_first_name | First Name | text | string | VARCHAR2(20) | No | 
 | contacts | contact_last_name | Last Name | text | string | VARCHAR2(20) | No | 
 | contacts | contact_title | Title | text | string | VARCHAR2(50) | Yes | 
-| contacts | contact_primary_phone | Primary Phone | text | string | VARCHAR2(25) | No | | format 9.999.999.9999 |
-| contacts | contact_secondary_phone | Secondary Phone | text | string | VARCHAR2(25) | Yes | | format 9.999.999.9999 |
+| contacts | contact_primary_phone | Primary Phone | phone | string | VARCHAR2(25) | No | 
+| contacts | contact_secondary_phone | Secondary Phone | phone | string | VARCHAR2(25) | Yes | 
