@@ -1,8 +1,8 @@
 
 # Table - Fields
 
-| Table | Attribute | Label/Placeholder | Input Type | Data Type | Data Type (Oracle) | Nullable
-|:--|:--|:--|:--|:--|:--|:--
+| Table | [Column](Ref.Column) | Label/Placeholder | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation)
+|:--|:--|:--|:--|:--|:--|:--|:--
 | fields | field_id |  | text | number | NUMBER(6,0) | No
 | fields | park_id |  | text | number | NUMBER(6,0) | No
 | fields | field_name |  | text | string | VARCHAR2(50) | No
