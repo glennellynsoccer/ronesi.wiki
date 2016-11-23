@@ -6,8 +6,8 @@
 * [[Organizations|Table.Orgs]] **(VERIFIED)**
 * [[Contacts|Table.Contacts]] **(VERIFIED)**
 * [[Referees|Table.Referees]] **(UNVERIFIED)**
-* [[League Availability|Table.League Availability]] **(UNVERIFIED)**
-* [[Tournament Availability|Table.Tournament Availability]] **(UNVERIFIED)**
+* [[League Availability|Table.League-Availability]] **(UNVERIFIED)**
+* [[Tournament Availability|Table.Tournament-Availability]] **(UNVERIFIED)**
 * [[Games|Table.Games]] **(UNVERIFIED)**
 * [[Parks|Table.Parks]] **(VERIFIED)**
 * [[Rates|Table.Rates]] **(UNVERIFIED)**
@@ -18,6 +18,7 @@
 * [[Assign Games To Referee|Process.Assign-Games-To-Referee]] **(UNVERIFIED)**
 * [[Notify Referees Of Schedule|Process.Notify-Referees-Of-Schedule]] **(UNVERIFIED)**
 * [[Notify Referees Of Schedule Changes|Process.Notify-Referees-Of-Schedule-Changes]] **(UNVERIFIED)**
+* [[Send Email|Process.Send-Email]] **(UNVERIFIED)**
 * [[Calculate Referee Payment|Process.Calculate-Referee-Payment]] **(UNVERIFIED)**
 
 **Reports**
