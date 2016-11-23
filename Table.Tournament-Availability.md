@@ -2,7 +2,7 @@
 
 | Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
-| tournament availability | [id](Ref.Primary Key) | Tournament Availability ID | text | string | VARCHAR2(8) | No | | generated 
+| tournament availability | [id](Ref.Primary Key) | Tournament Availability ID |  | text | string | VARCHAR2(8) | No | | generated 
 | tournament availability | [event_id](Table.Events) | Event ID |  | select| string | VARCHAR2(6) | No | | from Referee
 | tournament availability | ref_email | Email |  | text | string | VARCHAR2(50) | Yes
 | tournament availability | ref_first_name | First Name |  | text | string | VARCHAR2(20) | No
