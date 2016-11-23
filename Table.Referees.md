@@ -3,7 +3,7 @@
 
 | Table | [Column](Ref.Column) | Label/Placeholder | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--
-| referees | id | Referee ID | text | string | VARCHAR2(6) | No
+| referees | [id](Ref.Primary Key) | Referee ID | text | string | VARCHAR2(6) | No
 | referees | ref_email | Email | text | string | VARCHAR2(50) | Yes
 | referees | ref_first_name | First Name | text | string | VARCHAR2(20) | No
 | referees | ref_last_name | Last Name | text | string | VARCHAR2(20) | No
