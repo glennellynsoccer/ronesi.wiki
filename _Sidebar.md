@@ -28,7 +28,7 @@
 * [[Referee Games|Report.Referee-Games]] **(VERIFIED)**
 * [[Referee Games Compressed|Report.Referee-Games-Compressed]] **(VERIFIED)**
 * [[Event Referee Pay Summary|Report.Event-Referee-Pay-Summary]] **(VERIFIED)**
-* [[Event Referee Pay Details|Report.Event-Referee-Pay-Details]] **(UNVERIFIED)**
+* [[Event Referee Pay Details|Report.Event-Referee-Pay-Details]] **(VERIFIED)**
 * [[Game Schedule By Club By Gender By Age Group|Report.Game-Schedule-By-Club-By-Gender-By-Age-Group]] **(UNVERIFIED)**
 
 **Available to Referees**
