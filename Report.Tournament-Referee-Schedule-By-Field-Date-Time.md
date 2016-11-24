@@ -8,3 +8,4 @@
 
 # Input
 * select from Events with Type=Tournament, sorted by date descending
+* select From and To Dates
