@@ -5,4 +5,4 @@
 * Columns - Date, Park, Field, Group, Sex, Game_Id, Home_Team, Away_Team, Referee_Center, Referee_AR1, Referee_AR2
 * Sort - Date, Park, Field, Time
 * New Page on Date
-* Format - web and pdf
+* Format - online and pdf
