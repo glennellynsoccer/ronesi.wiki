@@ -17,3 +17,4 @@
 
 # More
 * the from/to time entry can be arranged so Label/Placeholder may change or wont be repetitive
+* show actual dates from Events during add/update/delete
