@@ -3,8 +3,8 @@
 
 | Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
-| events | [id](Ref.Primary Key) | ID |  | text | number | NUMBER(5,0) | No | | generated
-| events | [org_id](Table.Orgs) | Org |  | select | number | NUMBER(3,0) | No | | LOV from Organizations, show Org Name, save Org ID
+| events | [id](Ref.Primary Key) | ID |  | text | number | VARCHAR2(11) | No | | generated
+| events | [org_id](Table.Orgs) | Org |  | select | number | VARCHAR2(11) | No | | LOV from Organizations, show Org Name, save Org ID
 | events | event_name | Event | Hawks Cup | text | string | VARCHAR2(100) | No
 | events | event_year | Year | 2016 | select | number | NUMBER(4,0) | No | | current year or next year
 | events | event_location | Location | Oak Brook, IL | text | string | VARCHAR2(100) | No
