@@ -17,6 +17,7 @@
 **Process**
 
 * [[League Assign Games To Referee|Process.League-Assign-Games-To-Referee]] **(UNVERIFIED)**
+* [[Tournament Assign Games To Referee|Process.Tournament-Assign-Games-To-Referee]] **(UNVERIFIED)**
 * [[Send Email|Process.Send-Email]] **(UNVERIFIED)**
 
 **Reports**
