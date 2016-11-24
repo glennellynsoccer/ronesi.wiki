@@ -14,3 +14,6 @@
 | tournament availability | tavail_mon_from | Monday From Time |  | text | time | DATE | Yes | | show only if Event has Monday; 24HH:MM
 | tournament availability | tavail_mon_to | Monday To Time |  | text | time | DATE | Yes | | show only if Event has Monday; 24HH:MM
 | tournament availability | tavail_comments | Comments | my daughter plays for Team Chicago U13 Girls | textarea | string | VARCHAR2(250) | Yes | | 
+
+# More
+* the from/to time entry can be arranged so Label/Placeholder may change or wont be repetitive
