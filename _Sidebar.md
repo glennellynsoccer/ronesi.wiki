@@ -8,7 +8,7 @@
 * [[Referees|Table.Referees]] **(VERIFIED)**
 * [[League Availability|Table.League-Availability]] **(VERIFIED)**
 * [[Tournament Availability|Table.Tournament-Availability]] **(VERIFIED)**
-* [[Games|Table.Games]] **(UNVERIFIED)**
+* [[Games|Table.Games]] **(VERIFIED)**
 * [[Parks|Table.Parks]] **(VERIFIED)**
 * [[Rates|Table.Rates]] **(VERIFIED)**
 * [[Events|Table.Events]] **(VERIFIED)**
