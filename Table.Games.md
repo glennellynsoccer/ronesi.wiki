@@ -4,9 +4,8 @@
 | Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
 | games | [id](Ref.Primary Key) | ID |  | text | string | VARCHAR2(11) | No | 
-| games | game_extid [id](Ref.Primary Key) | ID |  | text | string | VARCHAR2(11) | No | 
-| games | [event_id](Table.Events) | Event |  | text | number | VARCHAR2(11) | No
-| games | [org_id](Table.Organizations) | Organization |  | text | number | VARCHAR2(11) | Yes
+| games | game_extid_id | Game ID |  | text | string | VARCHAR2(11) | No |  | generated; make this more readable/predictable; eg. AA100001, AB100001, where AA= Org Initial or something
+| games | [event_org_id](Table.Event_Orgs) | Event Orgs |  | text | number | VARCHAR2(11) | No
 | games | [park_id](Table.Parks) | Park |  | text | number | VARCHAR2(11) | No
 | games | game_date | Date | 11/01/2016 | select | date | DATE | No | is(date) | MM/DD/YYYY; calendar
 | games | game_time | Time | 11:00am | text | string | VARCHAR2(8) | No | | HH:MMam
@@ -24,8 +23,8 @@
 # More
 * allow import from xls
 
-# Butchie
+## Butchie
+* 11/24 - added columns game_extid and event_org_id
 
-## Further
 
-# OJ
+## OJ
