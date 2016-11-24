@@ -24,7 +24,6 @@
 **Reports**
 
 * [[Game Schedule By Date Field Time|Report.Game-Schedule-By-Date-Field-Time]] **(UNVERIFIED)**
-* [[Game Schedule By Date Time Field|Report.Game-Schedule-By-Date-Time-Field]] **(UNVERIFIED)**
 * [[Referee Games|Report.Referee-Games]] **(UNVERIFIED)**
 * [[Compressed Referee Games|Report.Compressed-Referee-Games]] **(UNVERIFIED)**
 * [[Event Referee Game Summary|Report.Event-Referee-Game-Summary]] **(UNVERIFIED)**
