@@ -12,7 +12,7 @@
 * [[Parks|Table.Parks]] **(VERIFIED)**
 * [[Rates|Table.Rates]] **(VERIFIED)**
 * [[Events|Table.Events]] **(VERIFIED)**
-* [[Event Orgs|Table.Event_Orgs]] **(UNVERIFIED)**
+* [[Event Orgs|Table.Event_Orgs]] **(VERIFIED)**
 
 **Process**
 
