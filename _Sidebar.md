@@ -24,7 +24,8 @@
 **Reports**
 
 * [[League Referee Schedule By Date Field Time|Report.League-Referee-Schedule-By-Date-Field-Time]] **(VERIFIED)**
-* [[Tournament Schedule By Field Date Time|Report.Tournament-Referee-Schedule-By-Field-Date-Time]] **(UNVERIFIED)*** [[Referee Games|Report.Referee-Games]] **(UNVERIFIED)**
+* [[Tournament Schedule By Field Date Time|Report.Tournament-Referee-Schedule-By-Field-Date-Time]] **(VERIFIED)***
+* [[Referee Games|Report.Referee-Games]] **(UNVERIFIED)**
 * [[Compressed Referee Games|Report.Compressed-Referee-Games]] **(UNVERIFIED)**
 * [[Event Referee Game Summary|Report.Event-Referee-Game-Summary]] **(UNVERIFIED)**
 * [[Event Referee Game Details|Report.Event-Referee-Game-Details]] **(UNVERIFIED)**
