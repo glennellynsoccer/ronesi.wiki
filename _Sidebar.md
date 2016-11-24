@@ -30,7 +30,7 @@
 * [[Tournament Score Keeper|Report.Tournament-Score-Keeper]] **(VERIFIED)***
 * [[Referee Games|Report.Referee-Games]] **(VERIFIED)**
 * [[Referee Games Compressed|Report.Referee-Games-Compressed]] **(VERIFIED)**
-* [[Event Referee Game Summary|Report.Event-Referee-Game-Summary]] **(UNVERIFIED)**
+* [[Event Referee Pay Summary|Report.Event-Referee-Pay-Summary]] **(VERIFIED)**
 * [[Event Referee Game Details|Report.Event-Referee-Game-Details]] **(UNVERIFIED)**
 * [[Game Schedule By Club By Gender By Age Group|Report.Game-Schedule-By-Club-By-Gender-By-Age-Group]] **(UNVERIFIED)**
 
