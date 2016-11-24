@@ -18,5 +18,5 @@
 | referees | ref_prefered_age_min | Preferred Age Min | U8 | select | string | VARCHAR2(6) | No | | U5, U6, ... U19, Adult
 | referees | ref_prefered_age_max | Preferred Age Max | U14  | select | string | VARCHAR2(6) | No | | U5, U6, ... U19, Adult
 | referees | ref_assignor_max_age | Max Age | U19 | text | string | VARCHAR2(15) | Yes |  | only admin can see/update
-| referees | ref_assignor_rating | Rating | A | select | string | VARCHAR2(10) | Yes | | A,B,C,N; only admin can see/update
+| referees | ref_assignor_rating | Rating | A | select | string | VARCHAR2(3) | Yes | | A,B,C,New; only admin can see/update
 | referees | ref_active | Active | Y | select | boolean | VARCHAR2(1) | Yes | | Y or N; only admin can see/update
