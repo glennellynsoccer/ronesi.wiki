@@ -10,4 +10,3 @@
 # Input
 * select from Events with Type=League, sorted by date descending
 * select From and To Dates
-* select for a specific Referee, sorted by Last Name
