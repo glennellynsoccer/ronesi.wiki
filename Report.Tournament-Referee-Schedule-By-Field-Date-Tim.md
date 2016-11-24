@@ -1,0 +1,7 @@
+# Report - Tournament Referee Schedule By Field Date Time
+
+* Tables - Games, Parks, Referees 
+* Columns - Date, Park, Field, Group, Sex, Game_Id, Home_Team, Away_Team, Referee_Center, Referee_AR1, Referee_AR2
+* Sort - Park, Field, Date, Time
+* New Page on Park/Field
+* Format - online and pdf
