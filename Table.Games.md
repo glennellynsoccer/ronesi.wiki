@@ -3,7 +3,8 @@
 
 | Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
-| games | [id](Ref.Primary Key) | ID |  | text | string | VARCHAR2(11) | No
+| games | [id](Ref.Primary Key) | ID |  | text | string | VARCHAR2(11) | No | 
+| games | game_extid [id](Ref.Primary Key) | ID |  | text | string | VARCHAR2(11) | No | 
 | games | [event_id](Table.Events) | Event |  | text | number | VARCHAR2(11) | No
 | games | [org_id](Table.Organizations) | Organization |  | text | number | VARCHAR2(11) | Yes
 | games | [park_id](Table.Parks) | Park |  | text | number | VARCHAR2(11) | No
@@ -22,3 +23,8 @@
 
 # More
 * allow import from xls
+
+# Butchie
+
+
+# OJ
