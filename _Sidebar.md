@@ -17,10 +17,7 @@
 **Process**
 
 * [[Assign Games To Referee|Process.Assign-Games-To-Referee]] **(UNVERIFIED)**
-* [[Notify Referees Of Schedule|Process.Notify-Referees-Of-Schedule]] **(UNVERIFIED)**
-* [[Notify Referees Of Schedule Changes|Process.Notify-Referees-Of-Schedule-Changes]] **(UNVERIFIED)**
 * [[Send Email|Process.Send-Email]] **(UNVERIFIED)**
-* [[Calculate Referee Payment|Process.Calculate-Referee-Payment]] **(UNVERIFIED)**
 
 **Reports**
 
@@ -31,7 +28,7 @@
 * [[Referee Games|Report.Referee-Games]] **(VERIFIED)**
 * [[Referee Games Compressed|Report.Referee-Games-Compressed]] **(VERIFIED)**
 * [[Event Referee Pay Summary|Report.Event-Referee-Pay-Summary]] **(VERIFIED)**
-* [[Event Referee Game Details|Report.Event-Referee-Game-Details]] **(UNVERIFIED)**
+* [[Event Referee Pay Details|Report.Event-Referee-Pay-Details]] **(UNVERIFIED)**
 * [[Game Schedule By Club By Gender By Age Group|Report.Game-Schedule-By-Club-By-Gender-By-Age-Group]] **(UNVERIFIED)**
 
 **Available to Referees**
