@@ -5,7 +5,7 @@
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
 | orgs | [id](Ref.Primary Key) | ID |  | text | number | VARCHAR2(11) | No |  | generated |
 | orgs | org_name | Org Name | Glen Ellyn Park District  | text| string | VARCHAR2(100) | No | 
-| orgs | org_street | Org Street | 1501 Spring Rd, IL | text | string | VARCHAR2(50) | No | 
+| orgs | org_address | Org Address | 1501 Spring Rd, IL | text | string | VARCHAR2(50) | No | 
 | orgs | org_city | Org City| Glen Ellyn | text | string | VARCHAR2(50) | No | 
 | orgs | org_state | Org State | IL | text | string | VARCHAR2(5) | No | 
 | orgs | org_zip | Org Zip | 60137 | text | string | VARCHAR2(15) | No | 
