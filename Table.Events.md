@@ -13,7 +13,7 @@
 | events | event_rules | Rules | http://www.usaunitedsocceracademy.com/Hawks-Cup-Spring/general_rules.php | text | string | VARCHAR2(150) | Yes | | URL of tournament rules
 | events | event_w9 | W9 | .../W9.pdf | text | string | VARCHAR2(1) | Yes | | W9 pdf form if required
 | events | event_independent_contractor | IC | .../IC_Form.pdf | text | string | VARCHAR2(1) | Yes | | IC pdf form if required
-| events | event_self_addressed_envelope | Envelope | Y | boolean | string | VARCHAR2(1) | Yes
+| events | event_self_addressed_envelope | Envelope | Y | select| string | VARCHAR2(1) | Yes | | Y or N
 | events | event_fri | Friday |  | select | date | DATE | Yes | is(date) | for Type Tournament only; MM/DD/YYY; calendar
 | events | event_sat | Saturday |  | select | date | DATE | Yes | is(date) | for Type Tournament only; MM/DD/YYY; calendar
 | events | event_sun | Sunday  |  | select | date | DATE | Yes | is(date) | for Type Tournament only; MM/DD/YYY; calendar
