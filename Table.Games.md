@@ -19,13 +19,15 @@
 | games | [ref_ar1_id](Table.Referees) | AR1 |  | text | string | VARCHAR2(6) | Yes
 | games | [ref_ar2_id](Table.Referees) | AR2 |  | text | string | VARCHAR2(6) | Yes
 | games | game_comments | Comments | from 10/11 13:00 | textarea | string | VARCHAR2(250) | Yes
-| games | game_center_confirm_send | Center Confirm Send | | select | date | DATE | Yes | |
-| games | game_ar1_confirm_send | AR1 Confirm Send | | select | date | DATE | Yes | |
-| games | game_ar2_confirm_send | AR2 Confirm Send | | select | date | DATE | Yes | |
-| games | game_center_confirm | Center Confirmed |  | select | date | DATE | Yes | | 
-| games | game_ar1_confirm | AR1 Confirmed |  | select | date | DATE | Yes | | 
-| games | game_ar2_confirm | AR2 Confirmed |  | select | date | DATE | Yes | | 
-
+| games | game_center_confirm_send | Center Confirm Send | "date" | select | date | DATE | Yes | |
+| games | game_ar1_confirm_send | AR1 Confirm Send | "date" | select | date | DATE | Yes | |
+| games | game_ar2_confirm_send | AR2 Confirm Send | "date" | select | date | DATE | Yes | |
+| games | game_center_confirm | Center Confirmed |  "date" | select | date | DATE | Yes | | 
+| games | game_ar1_confirm | AR1 Confirmed |  "date" | select | date | DATE | Yes | | 
+| games | game_ar2_confirm | AR2 Confirmed |  "date" | select | date | DATE | Yes | | 
+| games | game_center_accept | Accept | Accept | select | text | string | VARCHAR2(1) | Yes | | "blank", Accept, Reject 
+| games | game_ar1_accept | "blank"| Accept | select | text | string | VARCHAR2(1) | Yes | | "blank", Accept, Reject 
+| games | game_ar2_accept | Reject | Accept | select | text | string | VARCHAR2(1) | Yes | | "blank", Accept, Reject 
 # More
 * allow import from xls
 
