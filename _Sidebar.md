@@ -19,7 +19,7 @@
 * [[League Assign Games To Referee|Process.League-Assign-Games-To-Referee]] **(VERIFIED)**
 * [[Tournament Assign Games To Referee|Process.Tournament-Assign-Games-To-Referee]] **(VERIFIED)**
 * [[Send Email|Process.Send-Email]] **(VERIFIED)**
-* [[Send Email Referee Games|Process.Send-Email-Referee-Games]] **(UNVERIFIED)**
+* [[Send Email Referee Games|Process.Send-Email-Referee-Games]] **(VERIFIED)**
 
 **Reports**
 
@@ -31,16 +31,12 @@
 * [[Referee Games Compressed|Report.Referee-Games-Compressed]] **(VERIFIED)**
 * [[Event Referee Pay Summary|Report.Event-Referee-Pay-Summary]] **(VERIFIED)**
 * [[Event Referee Pay Details|Report.Event-Referee-Pay-Details]] **(VERIFIED)**
-* [[Game Schedule By Club By Gender By Age Group|Report.Game-Schedule-By-Club-By-Gender-By-Age-Group]] **(UNVERIFIED)**
 
 **Available to Referees**
 
 * [[Referee Details Entry|Referee.Referee-Details-Entry]] **(UNVERIFIED)**
-* [[Referee Availability|Referee.Referee-Availability]] **(UNVERIFIED)**
-* [[Referee Games|Referee.Referee-Games]] **(UNVERIFIED)**
-* [[Events|Referee.Events]] **(UNVERIFIED)**
 * [[Available Games|Referee.Available-Games]] **(UNVERIFIED)**
-* [[Accept Reject Games|Accept-Reject-Games]] **(UNVERIFIED)**
+* [[Accept Reject Games|Accept-Reject-Games]] **(VERIFIED)**
 
 **More**
 
