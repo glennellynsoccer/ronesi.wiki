@@ -8,7 +8,7 @@
 | referees | ref_first_name | First Name | Juan | text | string | VARCHAR2(20) | No
 | referees | ref_last_name | Last Name | dela Cruz | text | string | VARCHAR2(20) | No
 | referees | ref_short_name | Short Name | deljua | text | string | VARCHAR2(8) | No | | first 3chars of last and first names; only admin can see/update
-| referees | ref_street | Street | 123 Main St | text | string | VARCHAR2(50) | No | | 
+| referees | ref_address | Address | 123 Main St | text | string | VARCHAR2(50) | No | | 
 | referees | ref_city | City | Glen Ellyn | text | string | VARCHAR2(50) | No | | valid City from State
 | referees | ref_state | State | IL | text | string | VARCHAR2(10) | No | | valid State
 | referees | ref_zip | ZIP | 60515 | text | string | VARCHAR2(10) | No | | valid Zip for City State
