@@ -11,7 +11,7 @@
   * Compute Referee Payroll
   * Compute Orgs Invoice
   * <->
-  * **Simulation: Bottom-up (table changes w/ help of excel)**
+  * **[Simulation: Bottom-up (table changes w/ help of excel)](Misc.Bottom-Up-Simulation-Referee-Assign)**
   * **[Simulation: Top-down (ui changes w/ help of wireframe)](Misc.Top-Down-Simulation-Referee-Assign)**
 
 * **VERIFY Reports**
