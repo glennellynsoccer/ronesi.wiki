@@ -19,12 +19,19 @@
 | games | [ref_ar1_id](Table.Referees) | AR1 |  | text | string | VARCHAR2(6) | Yes
 | games | [ref_ar2_id](Table.Referees) | AR2 |  | text | string | VARCHAR2(6) | Yes
 | games | game_comments | Comments | from 10/11 13:00 | textarea | string | VARCHAR2(250) | Yes
+| games | game_center_confirm_send | Center Confirm Send | | select | date | DATE | Yes | |
+| games | game_ar1_confirm_send | AR1 Confirm Send | | select | date | DATE | Yes | |
+| games | game_ar2_confirm_send | AR2 Confirm Send | | select | date | DATE | Yes | |
+| games | game_center_confirm | Center Confirmed |  | select | date | DATE | Yes | | 
+| games | game_ar1_confirm | AR1 Confirmed |  | select | date | DATE | Yes | | 
+| games | game_ar2_confirm | AR2 Confirmed |  | select | date | DATE | Yes | | 
 
 # More
 * allow import from xls
 
 ## Butchie
 * 11/24 - added columns game_extid and event_org_id
+* 11/25 - added columns Center/AR* confirm_send and confirm
 
 
 ## OJ
