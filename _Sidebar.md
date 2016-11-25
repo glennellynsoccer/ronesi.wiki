@@ -4,6 +4,7 @@
 **Tables**
 
 * [[Organizations|Table.Orgs]] **(VERIFIED)**
+* [[Leagues|Table.Leagues]] **(VERIFIED)**
 * [[Contacts|Table.Contacts]] **(VERIFIED)**
 * [[Referees|Table.Referees]] **(VERIFIED)**
 * [[League Availability|Table.League_Availability]] **(VERIFIED)**
