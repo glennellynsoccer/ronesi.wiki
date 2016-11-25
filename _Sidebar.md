@@ -41,3 +41,7 @@
 * [[Events|Referee.Events]] **(UNVERIFIED)**
 * [[Available Games|Referee.Available-Games]] **(UNVERIFIED)**
 * [[Accept Reject Games|Accept-Reject-Games]] **(UNVERIFIED)**
+
+**More**
+
+* [[Glossary]]
