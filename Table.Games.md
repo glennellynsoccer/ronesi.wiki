@@ -8,7 +8,8 @@
 | games | [event_org_id](Table.Event_Orgs) | Event Orgs |  | text | number | VARCHAR2(11) | No
 | games | [park_id](Table.Parks) | Park |  | text | number | VARCHAR2(11) | No
 | games | game_date | Date | 11/01/2016 | select | date | DATE | No | is(date) | MM/DD/YYYY; calendar
-| games | game_time | Time | 11:00am | text | string | VARCHAR2(8) | No | | HH:MMam
+| games | game_start_time | Start Time | 11:00am | text | string | VARCHAR2(8) | No | | HH:MMam
+| games | game_end_time | End Time | 12:30pm | text | string | VARCHAR2(8) | No | | HH:MMam
 | games | game_field | Field | A | text | string | VARCHAR2(15) | Yes
 | games | game_sex | Sex  | B | select | string | VARCHAR2(1) | No | | B,G
 | games | [rate_group_name](Table.Rates) | Age Group | U12 | select | string | VARCHAR2(15) | No | | 
