@@ -11,7 +11,7 @@
 | games | game_start_time | Start Time | 11:00am | text | string | VARCHAR2(8) | No | | HH:MMam
 | games | game_end_time | End Time | 12:30pm | text | string | VARCHAR2(8) | No | | HH:MMam
 | games | game_field | Field | A | text | string | VARCHAR2(15) | Yes
-| games | game_sex | Sex  | B | select | string | VARCHAR2(1) | No | | B,G
+| games | game_sex | Sex  | B | select | string | VARCHAR2(10) | No | | B,G
 | games | [rate_group_name](Table.Rates) | Age Group | U12 | select | string | VARCHAR2(15) | No | | 
 | games | game_flight | flight | Platinum | text | string | VARCHAR2(12) | Yes
 | games | game_home_team | Home | Barcelona | text | string | VARCHAR2(25) | No
