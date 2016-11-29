@@ -37,7 +37,7 @@
 
 * [[Referee Details Entry|Referee.Referee-Details-Entry]] **(UNVERIFIED)**
 * [[Available Games|Referee.Available-Games]] **(UNVERIFIED)**
-* [[Accept Reject Games|Accept-Reject-Games]] **(VERIFIED)**
+* [[Accept Reject Games|Referee.Accept-Reject-Games]] **(VERIFIED)**
 
 **More**
 
