@@ -1,7 +1,7 @@
 
 # Table - Events
 
-| Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
+| Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input-Type) | [Data Type](Ref.Data-Type) | [Data Type (Oracle)](Ref.Data-Type-Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
 | events | [id](Ref.Primary Key) | ID |  | text | number | VARCHAR2(11) | No | | generated
 | events | [org_id](Table.Orgs) | Org |  | select | number | VARCHAR2(11) | No | | LOV from Organizations, show Org Name, save Org ID
