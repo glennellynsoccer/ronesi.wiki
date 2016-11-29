@@ -1,7 +1,7 @@
 
 # Table - Parks
 
-| Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
+| Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input-Type) | [Data Type](Ref.Data-Type) | [Data Type (Oracle)](Ref.Data-Type-Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
 | parks | [id](Ref.Primary Key) | ID |  | text | number | VARCHAR2(11) | No | | generated
 | parks | park_name | Park Name | Ackerman Park | text | string | VARCHAR2(100) | No
