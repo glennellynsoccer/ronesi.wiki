@@ -1,7 +1,7 @@
 
 # Table - Referees
 
-| Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
+| Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input-Type) | [Data Type](Ref.Data-Type) | [Data Type (Oracle)](Ref.Data-Type-Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
 | referees | [id](Ref.Primary Key) | ID |  | text | string | VARCHAR2(11) | No
 | referees | ref_email | Email | juandelacruz@gmail.com | text | string | VARCHAR2(50) | No | is(email) 
