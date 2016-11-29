@@ -1,7 +1,7 @@
 
 # Table - Games
 
-| Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
+| Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input-Type) | [Data Type](Ref.Data-Type) | [Data Type (Oracle)](Ref.Data-Type-Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
 | games | [id](Ref.Primary Key) | ID |  | text | string | VARCHAR2(11) | No | 
 | games | game_extid_id | Game ID |  | text | string | VARCHAR2(11) | No |  | generated; make this more readable/predictable; eg. AA100001, AB100001, where AA= Org Initial or something
