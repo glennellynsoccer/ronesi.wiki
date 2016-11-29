@@ -1,6 +1,6 @@
 # Table - League Availability
 
-| Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input Type) | [Data Type](Ref.Data Type) | [Data Type (Oracle)](Ref.Data Type Oracle) | Nullable | [Validation](Ref.Validation) | Comments
+| Table | [Column](Ref.Column) | Label/Placeholder | Examples | [Input Type](Ref.Input-Type) | [Data Type](Ref.Data-Type) | [Data Type (Oracle)](Ref.Data-Type-Oracle) | Nullable | [Validation](Ref.Validation) | Comments
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--
 | league_availability | [id](Ref.Primary Key) | ID |  | text | string | VARCHAR2(11) | No | | generated 
 | league_availability | [event_id](Table.Events) | Event |  | select| string | VARCHAR2(11)  | No | | from Events
