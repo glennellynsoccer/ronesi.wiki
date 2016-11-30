@@ -10,4 +10,4 @@
 | referee_assignments | refassign_offer_date | Referee Confirm Send | 42675 | text | string |  | Yes |  | When assignment was sent
 | referee_assignments | refassign_response_date | Referee Confirm | 42675 | text | string |  | Yes |  | When referee responded
 | referee_assignments | refassign_response | Referee Accept | Accepted/Rejected | text | string |  | Yes |  | 
-| referee_assignments | rate_id |  |  |  |  |  |  |  | 
+| referee_assignments | rate_id |  |  | select | string |  | No |  | 
