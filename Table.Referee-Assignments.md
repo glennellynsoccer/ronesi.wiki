@@ -6,4 +6,8 @@
 | referee_assignments | id | ID |  | text | string | VARCHAR2(11) | No |  | 
 | referee_assignments | game_id | Game |  | select | string |  | No |  | 
 | referee_assignments | ref_id | Referee |  | select | string |  | No |  | 
-| referee_assignments | refassign_type | Referee Assignment Type | Center, Assistant, .. | text | string |  |  |  | 
+| referee_assignments | refassign_type | Referee Assignment Type | Center, AR1, AR2 | text | string |  | Yes |  | 
+| referee_assignments | refassign_offer_date | Referee Confirm Send | 42675 | text | string |  | Yes |  | When assignment was sent
+| referee_assignments | refassign_response_date | Referee Confirm | 42675 | text | string |  | Yes |  | When referee responded
+| referee_assignments | refassign_response | Referee Accept | Accepted/Rejected | text | string |  | Yes |  | 
+| referee_assignments | rate_id |  |  |  |  |  |  |  | 
